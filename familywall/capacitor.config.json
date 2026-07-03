@@ -1,0 +1,6 @@
+{
+  "appId": "com.familywall.app",
+  "appName": "FamilyWall",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}

@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: familywall
+    env: static
+    buildCommand: ""
+    publishPath: ./familywall

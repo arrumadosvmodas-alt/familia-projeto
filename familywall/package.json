@@ -1,0 +1,19 @@
+{
+  "name": "familywall",
+  "version": "1.0.0",
+  "description": "Organize sua família: calendário, listas de compras e tarefas em um só lugar.",
+  "main": "index.html",
+  "scripts": {
+    "start": "node server.js",
+    "cap:init": "npx.cmd cap init FamilyWall com.familywall.app --web-dir=.",
+    "cap:add-android": "npm.cmd install @capacitor/android && npx.cmd cap add android",
+    "cap:sync": "npx.cmd cap sync",
+    "cap:open-android": "npx.cmd cap open android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
